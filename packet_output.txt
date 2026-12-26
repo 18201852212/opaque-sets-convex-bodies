@@ -1,0 +1,4 @@
+4 parts/segment; 120 unordered distinct boxes; [0.227516316610, 0.471957654197]
+8 parts/segment; 496 unordered distinct boxes; [0.268695871949, 0.387835522212]
+16 parts/segment; 2016 unordered distinct boxes; [0.293049672349, 0.351996240407]
+32 parts/segment; 8128 unordered distinct boxes; [0.306361547330, 0.335727176922]
